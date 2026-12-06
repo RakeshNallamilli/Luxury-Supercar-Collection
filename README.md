@@ -26,4 +26,3 @@ Through this project, I developed my understanding of website development, JavaS
 
 ## Author
 Created as a personal IT project
-file:///C:/Users/rakes/OneDrive%20-%20Cardinal%20Newman%20College/Luxury%20Cheese%20Website/index.html 
