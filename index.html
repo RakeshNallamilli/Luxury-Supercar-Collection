@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Supercar Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HTML STRUCTURE - This is the skeleton of our page -->
+    
+    <!-- Step 1: Basic HTML content -->
+    <div class="header">
+        <h1> 🏎️ Luxury Supercar Collection</h1>
+        <p>Discover the world's finest cars</p>
+    </div>
+
+       <div class="car-container">
+        <!-- First car -->
+        <div class="car-card" onclick="showMessage(' Ferrari F80')">
+            <div class="car-name">Ferrari F80</div>
+            <img src="OIP (1).webp" width="250px">
+            <div class="car-country">Italy</div>
+            <div class="car-price">£3,900,000 </div>
+            <div class="car-description">
+                The Ferrari F80 is a limited-edition hybrid supercar producing 1,184 hp, combining a 3.0L twin-turbo V6 with three electric motors, capable of 0-100 km/h in 2.15 seconds and a top speed of 350 km/h.
+            </div>
+        </div>
+
+           <!-- Second car -->
+        <div class="car-card" onclick="showMessage('Lamborghini Aventador')">
+            <div class="car-name">Lamborghini Aventador</div>
+            <img src="OIP.webp" width="250px">
+            <div class="car-country">Italy</div>
+            <div class="car-price">£750,000</div>
+            <div class="car-description">
+                The Lamborghini Aventador is a mid-engine, two-seater supercar powered by a naturally aspirated 6.5-liter V12 engine, combining extreme performance, aggressive design, and cutting-edge technology.
+            </div>
+        </div>
+        <!-- Third car -->
+        <div class="car-card" onclick="showMessage('Bugatti Tourbillion')">
+            <div class="car-name">Bugatti Tourbillion</div>
+            <img src="bugatti-tourbillon.jpg" width="250px">
+            <div class="car-country">France</div>
+            <div class="car-price">£4,400,000</div>
+            <div class="car-description">
+                The Bugatti Tourbillon is a 2026 hyper sports car featuring a naturally aspirated V16 engine combined with three electric motors, delivering 1,775 hp and a top speed of 276 mph.
+            </div>
+        </div>
+    </div>
+
+       </div>
+       <!-- Controls section -->
+    <div class="controls">
+        <button class="fun-button" onclick="changeTheme()">
+            Change Theme
+        </button>
+        <button class="fun-button" onclick="showTotalPrice()">
+            Calculate Total Price
+        </button>
+    </div>
+
+    <div id="message" style="text-align: center; margin-top: 20px; font-size: 1.2em; color: #e74c3c;">
+        Click on a car card or button to see JavaScript in action!
+    </div> 
+    <script src="script.js" ></script> 
+</body>
+
+</html>
